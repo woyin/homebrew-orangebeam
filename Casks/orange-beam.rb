@@ -6,8 +6,8 @@
 #
 # After each release, update version and sha256 (shasum -a 256 of the zip).
 cask "orange-beam" do
-  version "1.0.7"
-  sha256 "8a54a2c253d06ccd7b8175bd2d0226e5187122397d0593eafb9bd7643208775f"
+  version "1.1.0"
+  sha256 "aa186f11f634efd3be4c25f1657cd8271c490e49e5ca061c07cf1c80d5a80c94"
 
   url "https://github.com/woyin/OrangeBeam/releases/download/v#{version}/Orange-Beam-macos-arm64.zip"
   name "Orange Beam"
